@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Openora Customer",
+    "slug": "openora-customer",
+    "scheme": "openora-customer",
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"]
+  }
+}

@@ -1,0 +1,65 @@
+/* Opennora design tokens — shared across every product (Social, Marketplace,
+   Jobs, Creator Studio, Business Hub, Admin). Dark-first.
+   Light is :root, dark is .dark. Consumed by Tailwind via @openora/ui/preset.
+
+   Palette (per Opennora ecosystem vision):
+   Primary Royal Blue #2563EB | Secondary Violet #7C3AED | Accent Cyan #06B6D4
+   Success #22C55E | Warning #F59E0B | Error #EF4444
+   Dark bg #0B1120 | surface #111827 | elevated #1F2937
+   Light bg #F8FAFC | cards #FFFFFF | text #0F172A */
+
+:root {
+  --background: 210 40% 98%; /* #F8FAFC */
+  --foreground: 222 47% 11%; /* #0F172A */
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+
+  --primary: 221 83% 53%; /* #2563EB */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 258 90% 66%; /* #7C3AED */
+  --secondary-foreground: 0 0% 100%;
+  --accent: 190 95% 42%; /* #06B6D4 */
+  --accent-foreground: 222 47% 11%;
+
+  --success: 142 71% 45%; /* #22C55E */
+  --warning: 38 92% 50%; /* #F59E0B */
+  --destructive: 0 84% 60%; /* #EF4444 */
+  --destructive-foreground: 0 0% 100%;
+
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 221 83% 53%;
+
+  --radius: 0.75rem; /* 12px */
+}
+
+.dark {
+  --background: 222 47% 11%; /* #0B1120 */
+  --foreground: 210 40% 98%; /* #F9FAFB */
+  --card: 222 47% 13%; /* #111827 */
+  --card-foreground: 210 40% 98%;
+  --popover: 222 47% 13%;
+  --popover-foreground: 210 40% 98%;
+
+  --primary: 221 83% 60%;
+  --primary-foreground: 222 47% 11%;
+  --secondary: 258 90% 70%;
+  --secondary-foreground: 222 47% 11%;
+  --accent: 190 95% 50%;
+  --accent-foreground: 222 47% 11%;
+
+  --success: 142 71% 45%;
+  --warning: 38 92% 50%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --muted: 217 33% 17%; /* #1F2937 elevated */
+  --muted-foreground: 215 20% 65%; /* #9CA3AF */
+  --border: 217 33% 20%;
+  --input: 217 33% 20%;
+  --ring: 221 83% 60%;
+}

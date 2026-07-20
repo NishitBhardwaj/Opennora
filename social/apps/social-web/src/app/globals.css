@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opennora design tokens come from @openora/ui/src/styles/theme.css so the
+   Social app shares the exact same palette as Marketplace, Admin, etc. */
+@import "@openora/ui/styles/theme.css";
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}

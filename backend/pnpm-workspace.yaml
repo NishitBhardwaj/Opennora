@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  # Mobile (Expo) app scaffolds are not part of the web build pipeline.
+  - "!apps/mobile-customer"
+  - "!apps/mobile-seller"
+  - "!apps/mobile-admin"

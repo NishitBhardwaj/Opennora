@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Prisma generated client (regenerated via `pnpm --filter @openora/database run generate`)
+# Keep schema + migrations, ignore generated client
+**/node_modules/.prisma/
+**/.prisma/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Mobile (Expo) generated
+.expo/
+apps/mobile-*/node_modules/
+
+# Misc
+*.tsbuildinfo
+coverage/

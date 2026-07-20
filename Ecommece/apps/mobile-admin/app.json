@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Openora Admin",
+    "slug": "openora-admin",
+    "scheme": "openora-admin",
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"]
+  }
+}
